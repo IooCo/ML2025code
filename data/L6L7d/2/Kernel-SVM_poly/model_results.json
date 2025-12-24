@@ -1,0 +1,12 @@
+{
+    "model_name": "Kernel-SVM_poly",
+    "C": 1.0,
+    "train_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "n_support_vectors": 3,
+    "alpha_min": -1.6119547352113097e-12,
+    "alpha_max": 0.00016659875086349376,
+    "alpha_mean": 1.2411958370441377e-06,
+    "kernel": "poly",
+    "degree": 4
+}

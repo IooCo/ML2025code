@@ -1,0 +1,6 @@
+PINV Training Time: 0.000000 seconds
+Gradient Descent Training Time: 0.011589 seconds
+PINV Train Accuracy: 100.00%, Test Accuracy: 100.00%
+Gradient Descent Train Accuracy: 100.00%, Test Accuracy: 100.00%
+W_pinv: [-0.18046554 -0.19772885  0.03626589]
+W_grad: [-0.16669606 -0.21160214  0.11108991]

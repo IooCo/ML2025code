@@ -1,0 +1,16 @@
+{
+    "random_seed": 42,
+    "n_samples_per_class": 200,
+    "class1_mean": [
+        3,
+        0
+    ],
+    "class2_mean": [
+        0,
+        3
+    ],
+    "covariance": "identity_2x2",
+    "train_size": 280,
+    "test_size": 120,
+    "test_ratio": 0.3
+}

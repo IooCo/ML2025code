@@ -1,0 +1,12 @@
+{
+    "model_name": "Kernel-SVM_rbf",
+    "C": 1.0,
+    "train_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "n_support_vectors": 38,
+    "alpha_min": 2.1701097905649147e-08,
+    "alpha_max": 0.7643169654738039,
+    "alpha_mean": 0.04534349754029818,
+    "kernel": "rbf",
+    "gamma": 0.5
+}

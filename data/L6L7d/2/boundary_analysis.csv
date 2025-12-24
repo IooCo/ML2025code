@@ -1,0 +1,4 @@
+model,boundary_non_sv,boundary_threshold
+Dual-SVM,0,0.1
+Kernel-SVM_poly,0,0.1
+Kernel-SVM_rbf,0,0.1

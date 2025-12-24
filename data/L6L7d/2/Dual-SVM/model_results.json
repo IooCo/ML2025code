@@ -1,0 +1,11 @@
+{
+    "model_name": "Dual-SVM",
+    "C": 1.0,
+    "train_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "n_support_vectors": 3,
+    "alpha_min": 6.786063985104205e-12,
+    "alpha_max": 0.25574880817336654,
+    "alpha_mean": 0.001826777231514152,
+    "kernel": "linear"
+}

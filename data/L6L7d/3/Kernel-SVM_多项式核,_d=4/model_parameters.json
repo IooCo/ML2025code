@@ -1,0 +1,27 @@
+{
+    "model_name": "Kernel-SVM (\u591a\u9879\u5f0f\u6838, d=4)",
+    "C": 1.0,
+    "train_accuracy": 0.9892857142857143,
+    "test_accuracy": 0.9666666666666667,
+    "n_support_vectors": 12,
+    "support_vector_indices": [
+        17,
+        18,
+        24,
+        60,
+        65,
+        93,
+        99,
+        177,
+        251,
+        257,
+        270,
+        275
+    ],
+    "alpha_min": -1.0895864007646885e-10,
+    "alpha_max": 0.9999999986238273,
+    "alpha_mean": 0.021753457606242622,
+    "kernel_type": "poly",
+    "polynomial_degree": 4,
+    "rbf_gamma": 0.5
+}

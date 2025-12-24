@@ -1,0 +1,5 @@
+算法,训练准确率,测试准确率,支持向量数
+Primal-SVM,1.0,1.0,2
+Dual-SVM,1.0,1.0,3
+Kernel-SVM_poly,1.0,1.0,3
+Kernel-SVM_rbf,1.0,1.0,38

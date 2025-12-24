@@ -1,0 +1,12 @@
+{
+    "model_name": "Primal-SVM",
+    "C": 1.0,
+    "train_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "n_support_vectors": 2,
+    "w": [
+        -0.4967108158057852,
+        -0.51456398137313
+    ],
+    "b": -0.06492624511870822
+}
